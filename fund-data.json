@@ -1,31 +1,30 @@
 {
-  "updatedAt": "2026-12-07 07:20:33",
+  "updatedAt": "2026-12-08 10:29:50",
   "funds": [
     {
       "code": "000171",
       "name": "易方达裕丰回报债券A",
       "company": "易方达基金",
       "manager": "张清华",
-      "nav": 1.9485,
-      "navDate": "2026-12-04",
+      "nav": 1.9422,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 1.75,
-        "m1": -0.46,
-        "m3": -5.23,
-        "m6": -7.08,
-        "y1": 3.53,
-        "y2": 8.61,
-        "y3": 17.45
+        "ytd": 1.42,
+        "m1": -0.27,
+        "m3": -6.45,
+        "m6": -6.63,
+        "y1": 2.44,
+        "y2": 7.84,
+        "y3": 16.93
       },
       "risk": {
-        "annualVol": 8.62,
+        "annualVol": 8.63,
         "maxDrawdown": -12.46,
-        "sharpe": 0.5,
-        "calmar": 0.43,
-        "sortino": 0.48
+        "sharpe": 0.3,
+        "calmar": 0.3,
+        "sortino": 0.29
       },
       "history": [
-        2.086,
         2.096,
         2.071,
         2.071,
@@ -114,9 +113,67 @@
         1.9566,
         1.9621,
         1.9599,
-        1.9485
+        1.9485,
+        1.9422
       ],
-      "quarterlyHistory": [],
+      "quarterlyHistory": [
+        {
+          "quarter": "24Q4",
+          "stock": "13.92",
+          "bond": "114.95",
+          "cash": "0.79",
+          "other": "-29.7"
+        },
+        {
+          "quarter": "25Q1",
+          "stock": "16.26",
+          "bond": "114.71",
+          "cash": "0.60",
+          "other": "-31.6"
+        },
+        {
+          "quarter": "25Q2",
+          "stock": "19.07",
+          "bond": "112.92",
+          "cash": "4.27",
+          "other": "-36.3"
+        },
+        {
+          "quarter": "25Q3",
+          "stock": "18.91",
+          "bond": "82.65",
+          "cash": "0.27",
+          "other": "-1.8"
+        },
+        {
+          "quarter": "25Q4",
+          "stock": "19.11",
+          "bond": "97.68",
+          "cash": "0.25",
+          "other": "-17.0"
+        },
+        {
+          "quarter": "26Q1",
+          "stock": "17.95",
+          "bond": "92.70",
+          "cash": "0.23",
+          "other": "-10.9"
+        },
+        {
+          "quarter": "26Q2",
+          "stock": "19.04",
+          "bond": "92.50",
+          "cash": "0.18",
+          "other": "-11.7"
+        },
+        {
+          "quarter": "26Q3",
+          "stock": "13.73",
+          "bond": "94.46",
+          "cash": "0.27",
+          "other": "-8.5"
+        }
+      ],
       "scenarioReturns": {
         "bondCrash2022": -0.48,
         "equityRally2023": 1.87,
@@ -125,12 +182,12 @@
         "rateCut2025": 1.48
       },
       "betaDecomp": {
-        "eqBeta": 0.187,
-        "bdBeta": 0.559,
-        "alpha": -38.52,
-        "rSquared": 0.06,
-        "trackingErr": 8.37,
-        "infoRatio": -4.6
+        "eqBeta": 0.189,
+        "bdBeta": 0.567,
+        "alpha": -39.88,
+        "rSquared": 0.061,
+        "trackingErr": 8.38,
+        "infoRatio": -4.76
       }
     },
     {
@@ -138,26 +195,25 @@
       "name": "招商产业债券A",
       "company": "招商基金",
       "manager": "马龙",
-      "nav": 1.8689,
-      "navDate": "2026-12-04",
+      "nav": 1.8693,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 1.34,
-        "m1": -0.09,
-        "m3": 0.15,
-        "m6": 0.4,
-        "y1": 1.49,
-        "y2": 3.07,
-        "y3": 7.66
+        "ytd": 1.36,
+        "m1": -0.11,
+        "m3": 0.16,
+        "m6": 0.44,
+        "y1": 1.52,
+        "y2": 3.02,
+        "y3": 7.67
       },
       "risk": {
         "annualVol": 0.28,
         "maxDrawdown": -0.29,
-        "sharpe": 4.21,
-        "calmar": 7.84,
-        "sortino": 2.35
+        "sharpe": 4.38,
+        "calmar": 8.01,
+        "sortino": 2.42
       },
       "history": [
-        1.8632,
         1.8633,
         1.8632,
         1.8632,
@@ -246,7 +302,8 @@
         1.8678,
         1.8683,
         1.8689,
-        1.8689
+        1.8689,
+        1.8693
       ],
       "quarterlyHistory": [
         {
@@ -302,10 +359,10 @@
       "betaDecomp": {
         "eqBeta": -0.003,
         "bdBeta": 0.012,
-        "alpha": 1.87,
-        "rSquared": 0.016,
+        "alpha": 1.89,
+        "rSquared": 0.017,
         "trackingErr": 0.27,
-        "infoRatio": 6.82
+        "infoRatio": 6.87
       }
     },
     {
@@ -313,26 +370,25 @@
       "name": "银华可转债债券A",
       "company": "银华基金",
       "manager": "王鑫",
-      "nav": 1.3406,
-      "navDate": "2026-12-04",
+      "nav": 1.3369,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -19.15,
-        "m1": -3.56,
-        "m3": -11.06,
-        "m6": -20.29,
-        "y1": -14.45,
-        "y2": 4.73,
-        "y3": 3.35
+        "ytd": -19.38,
+        "m1": -5.04,
+        "m3": -11.58,
+        "m6": -19.13,
+        "y1": -16.62,
+        "y2": 3.39,
+        "y3": 2.86
       },
       "risk": {
-        "annualVol": 19.71,
+        "annualVol": 19.67,
         "maxDrawdown": -28.99,
-        "sharpe": -1.12,
-        "calmar": -0.72,
-        "sortino": -1.16
+        "sharpe": -1.28,
+        "calmar": -0.83,
+        "sortino": -1.32
       },
       "history": [
-        1.542,
         1.5737,
         1.542,
         1.5579,
@@ -421,7 +477,8 @@
         1.3635,
         1.3744,
         1.3679,
-        1.3406
+        1.3406,
+        1.3369
       ],
       "quarterlyHistory": [
         {
@@ -489,12 +546,12 @@
         "rateCut2025": 12.4
       },
       "betaDecomp": {
-        "eqBeta": 0.532,
-        "bdBeta": 0.158,
-        "alpha": -111.57,
+        "eqBeta": 0.529,
+        "bdBeta": 0.184,
+        "alpha": -112.15,
         "rSquared": 0.078,
-        "trackingErr": 18.92,
-        "infoRatio": -5.9
+        "trackingErr": 18.93,
+        "infoRatio": -5.92
       }
     },
     {
@@ -502,26 +559,25 @@
       "name": "民生加银鑫享债券A",
       "company": "民生加银基金",
       "manager": "孙伟",
-      "nav": 0.9026,
-      "navDate": "2026-12-04",
+      "nav": 0.8852,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -29.4,
-        "m1": -9.8,
-        "m3": -23.21,
-        "m6": -31.13,
-        "y1": -24.86,
-        "y2": -6.3,
-        "y3": 0.41
+        "ytd": -30.76,
+        "m1": -11.33,
+        "m3": -26.35,
+        "m6": -31.41,
+        "y1": -28.3,
+        "y2": -9.28,
+        "y3": -1.43
       },
       "risk": {
-        "annualVol": 30.36,
+        "annualVol": 30.4,
         "maxDrawdown": -43.11,
-        "sharpe": -1.19,
-        "calmar": -0.81,
-        "sortino": -1.24
+        "sharpe": -1.34,
+        "calmar": -0.92,
+        "sortino": -1.39
       },
       "history": [
-        1.2214,
         1.2508,
         1.2043,
         1.2195,
@@ -610,7 +666,8 @@
         0.9012,
         0.9267,
         0.9384,
-        0.9026
+        0.9026,
+        0.8852
       ],
       "quarterlyHistory": [],
       "scenarioReturns": {
@@ -621,12 +678,12 @@
         "rateCut2025": 10.72
       },
       "betaDecomp": {
-        "eqBeta": 0.889,
-        "bdBeta": -0.36,
-        "alpha": -176.54,
-        "rSquared": 0.091,
-        "trackingErr": 28.96,
-        "infoRatio": -6.1
+        "eqBeta": 0.891,
+        "bdBeta": -0.359,
+        "alpha": -178.77,
+        "rSquared": 0.092,
+        "trackingErr": 29.01,
+        "infoRatio": -6.16
       }
     },
     {
@@ -634,26 +691,25 @@
       "name": "易方达裕祥回报债券A",
       "company": "易方达基金",
       "manager": "张清华",
-      "nav": 1.5856,
-      "navDate": "2026-12-04",
+      "nav": 1.5931,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 2.44,
-        "m1": -1.3,
-        "m3": 1.37,
-        "m6": 2.44,
-        "y1": 3.53,
-        "y2": 14.42,
-        "y3": 30.59
+        "ytd": 2.93,
+        "m1": -0.7,
+        "m3": 0.01,
+        "m6": 3.05,
+        "y1": 3.83,
+        "y2": 14.45,
+        "y3": 31.29
       },
       "risk": {
-        "annualVol": 3.5,
+        "annualVol": 3.53,
         "maxDrawdown": -2.94,
-        "sharpe": 1.22,
-        "calmar": 1.83,
-        "sortino": 1.44
+        "sharpe": 1.35,
+        "calmar": 1.99,
+        "sortino": 1.6
       },
       "history": [
-        1.5526,
         1.5536,
         1.5545,
         1.5584,
@@ -742,9 +798,67 @@
         1.5912,
         1.589,
         1.5883,
-        1.5856
+        1.5856,
+        1.5931
       ],
-      "quarterlyHistory": [],
+      "quarterlyHistory": [
+        {
+          "quarter": "24Q4",
+          "stock": "19.65",
+          "bond": "83.19",
+          "cash": "0.16",
+          "other": "-3.0"
+        },
+        {
+          "quarter": "25Q1",
+          "stock": "18.28",
+          "bond": "82.33",
+          "cash": "0.17",
+          "other": "-0.8"
+        },
+        {
+          "quarter": "25Q2",
+          "stock": "19.83",
+          "bond": "93.47",
+          "cash": "0.17",
+          "other": "-13.5"
+        },
+        {
+          "quarter": "25Q3",
+          "stock": "19.49",
+          "bond": "81.64",
+          "cash": "0.05",
+          "other": "-1.2"
+        },
+        {
+          "quarter": "25Q4",
+          "stock": "19.85",
+          "bond": "82.38",
+          "cash": "0.05",
+          "other": "-2.3"
+        },
+        {
+          "quarter": "26Q1",
+          "stock": "18.98",
+          "bond": "84.51",
+          "cash": "0.10",
+          "other": "-3.6"
+        },
+        {
+          "quarter": "26Q2",
+          "stock": "16.63",
+          "bond": "82.21",
+          "cash": "3.18",
+          "other": "-2.0"
+        },
+        {
+          "quarter": "26Q3",
+          "stock": "19.72",
+          "bond": "90.19",
+          "cash": "0.16",
+          "other": "-10.1"
+        }
+      ],
       "scenarioReturns": {
         "bondCrash2022": 0.96,
         "equityRally2023": 2.12,
@@ -753,12 +867,12 @@
         "rateCut2025": 4.34
       },
       "betaDecomp": {
-        "eqBeta": 0.027,
-        "bdBeta": 0.078,
-        "alpha": -2.6,
-        "rSquared": 0.007,
-        "trackingErr": 3.49,
-        "infoRatio": -0.75
+        "eqBeta": 0.024,
+        "bdBeta": 0.082,
+        "alpha": -1.28,
+        "rSquared": 0.006,
+        "trackingErr": 3.52,
+        "infoRatio": -0.36
       }
     },
     {
@@ -766,26 +880,25 @@
       "name": "招商金鸿债券A",
       "company": "招商基金",
       "manager": "马龙",
-      "nav": 1.2267,
-      "navDate": "2026-12-04",
+      "nav": 1.2284,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 0.07,
-        "m1": -1.26,
-        "m3": -2.0,
-        "m6": -1.79,
-        "y1": 1.74,
-        "y2": 9.82,
-        "y3": 14.45
+        "ytd": 0.2,
+        "m1": -1.31,
+        "m3": -2.03,
+        "m6": -1.43,
+        "y1": 1.55,
+        "y2": 9.87,
+        "y3": 14.56
       },
       "risk": {
         "annualVol": 3.58,
         "maxDrawdown": -4.03,
-        "sharpe": 0.43,
-        "calmar": 0.65,
-        "sortino": 0.46
+        "sharpe": 0.35,
+        "calmar": 0.58,
+        "sortino": 0.37
       },
       "history": [
-        1.2579,
         1.2618,
         1.2577,
         1.2597,
@@ -874,7 +987,8 @@
         1.2295,
         1.2316,
         1.2314,
-        1.2267
+        1.2267,
+        1.2284
       ],
       "quarterlyHistory": [],
       "scenarioReturns": {
@@ -885,12 +999,12 @@
         "rateCut2025": 4.92
       },
       "betaDecomp": {
-        "eqBeta": 0.111,
-        "bdBeta": 0.057,
-        "alpha": -18.86,
-        "rSquared": 0.103,
-        "trackingErr": 3.39,
-        "infoRatio": -5.57
+        "eqBeta": 0.11,
+        "bdBeta": 0.061,
+        "alpha": -18.48,
+        "rSquared": 0.101,
+        "trackingErr": 3.4,
+        "infoRatio": -5.44
       }
     },
     {
@@ -898,26 +1012,25 @@
       "name": "南方希元可转债债券A",
       "company": "南方基金",
       "manager": "刘文良",
-      "nav": 1.5827,
-      "navDate": "2026-12-04",
+      "nav": 1.5799,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -13.57,
-        "m1": -4.49,
-        "m3": -14.43,
-        "m6": -18.7,
-        "y1": -7.96,
-        "y2": 15.09,
-        "y3": 16.87
+        "ytd": -13.72,
+        "m1": -5.33,
+        "m3": -15.22,
+        "m6": -17.61,
+        "y1": -9.81,
+        "y2": 13.63,
+        "y3": 15.68
       },
       "risk": {
-        "annualVol": 18.66,
+        "annualVol": 18.64,
         "maxDrawdown": -25.37,
-        "sharpe": -0.69,
-        "calmar": -0.46,
-        "sortino": -0.71
+        "sharpe": -0.84,
+        "calmar": -0.57,
+        "sortino": -0.86
       },
       "history": [
-        1.9257,
         1.952,
         1.904,
         1.9115,
@@ -1006,9 +1119,67 @@
         1.6074,
         1.6122,
         1.6045,
-        1.5827
+        1.5827,
+        1.5799
       ],
-      "quarterlyHistory": [],
+      "quarterlyHistory": [
+        {
+          "quarter": "24Q4",
+          "stock": "18.49",
+          "bond": "111.84",
+          "cash": "1.60",
+          "other": "-31.9"
+        },
+        {
+          "quarter": "25Q1",
+          "stock": "13.76",
+          "bond": "100.49",
+          "cash": "1.45",
+          "other": "-15.7"
+        },
+        {
+          "quarter": "25Q2",
+          "stock": "13.95",
+          "bond": "101.20",
+          "cash": "1.28",
+          "other": "-16.4"
+        },
+        {
+          "quarter": "25Q3",
+          "stock": "16.78",
+          "bond": "96.45",
+          "cash": "1.31",
+          "other": "-14.5"
+        },
+        {
+          "quarter": "25Q4",
+          "stock": "16.54",
+          "bond": "101.47",
+          "cash": "1.15",
+          "other": "-19.2"
+        },
+        {
+          "quarter": "26Q1",
+          "stock": "18.27",
+          "bond": "99.55",
+          "cash": "3.32",
+          "other": "-21.1"
+        },
+        {
+          "quarter": "26Q2",
+          "stock": "19.93",
+          "bond": "85.60",
+          "cash": "1.21",
+          "other": "-6.7"
+        },
+        {
+          "quarter": "26Q3",
+          "stock": "18.37",
+          "bond": "96.27",
+          "cash": "1.46",
+          "other": "-16.1"
+        }
+      ],
       "scenarioReturns": {
         "bondCrash2022": -3.6,
         "equityRally2023": 6.99,
@@ -1017,12 +1188,12 @@
         "rateCut2025": 8.76
       },
       "betaDecomp": {
-        "eqBeta": 0.548,
-        "bdBeta": 0.546,
-        "alpha": -113.46,
+        "eqBeta": 0.546,
+        "bdBeta": 0.561,
+        "alpha": -113.38,
         "rSquared": 0.094,
-        "trackingErr": 17.75,
-        "infoRatio": -6.39
+        "trackingErr": 17.78,
+        "infoRatio": -6.38
       }
     },
     {
@@ -1030,26 +1201,25 @@
       "name": "易方达鑫转增利混合A",
       "company": "易方达基金",
       "manager": "杨康",
-      "nav": 2.153,
-      "navDate": "2026-12-04",
+      "nav": 2.1474,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -13.62,
-        "m1": -5.49,
-        "m3": -10.76,
-        "m6": -13.42,
-        "y1": -10.09,
-        "y2": 6.32,
-        "y3": 9.52
+        "ytd": -13.85,
+        "m1": -6.49,
+        "m3": -11.23,
+        "m6": -12.59,
+        "y1": -11.65,
+        "y2": 4.84,
+        "y3": 8.81
       },
       "risk": {
-        "annualVol": 14.38,
+        "annualVol": 14.35,
         "maxDrawdown": -22.15,
-        "sharpe": -1.11,
-        "calmar": -0.67,
-        "sortino": -1.11
+        "sharpe": -1.27,
+        "calmar": -0.77,
+        "sortino": -1.27
       },
       "history": [
-        2.4406,
         2.464,
         2.446,
         2.4601,
@@ -1138,7 +1308,8 @@
         2.1748,
         2.1768,
         2.1751,
-        2.153
+        2.153,
+        2.1474
       ],
       "quarterlyHistory": [
         {
@@ -1206,12 +1377,12 @@
         "rateCut2025": 3.78
       },
       "betaDecomp": {
-        "eqBeta": 0.326,
-        "bdBeta": 0.078,
-        "alpha": -69.75,
+        "eqBeta": 0.324,
+        "bdBeta": 0.077,
+        "alpha": -69.06,
         "rSquared": 0.055,
-        "trackingErr": 13.95,
-        "infoRatio": -5.0
+        "trackingErr": 13.96,
+        "infoRatio": -4.95
       }
     },
     {
@@ -1219,26 +1390,25 @@
       "name": "嘉实稳宏债券A",
       "company": "嘉实基金",
       "manager": "赖礼辉",
-      "nav": 1.5638,
-      "navDate": "2026-12-04",
+      "nav": 1.5652,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -12.79,
-        "m1": -4.76,
-        "m3": -13.52,
-        "m6": -17.15,
-        "y1": -5.37,
-        "y2": 11.77,
-        "y3": 11.95
+        "ytd": -12.71,
+        "m1": -4.5,
+        "m3": -13.97,
+        "m6": -14.92,
+        "y1": -7.41,
+        "y2": 11.19,
+        "y3": 11.57
       },
       "risk": {
-        "annualVol": 19.38,
+        "annualVol": 19.35,
         "maxDrawdown": -25.37,
-        "sharpe": -0.47,
-        "calmar": -0.32,
-        "sortino": -0.46
+        "sharpe": -0.63,
+        "calmar": -0.43,
+        "sortino": -0.61
       },
       "history": [
-        1.7971,
         1.8173,
         1.7723,
         1.7763,
@@ -1327,7 +1497,8 @@
         1.5823,
         1.5848,
         1.5836,
-        1.5638
+        1.5638,
+        1.5652
       ],
       "quarterlyHistory": [
         {
@@ -1395,12 +1566,12 @@
         "rateCut2025": 7.96
       },
       "betaDecomp": {
-        "eqBeta": 0.422,
-        "bdBeta": 0.552,
-        "alpha": -88.45,
-        "rSquared": 0.053,
+        "eqBeta": 0.416,
+        "bdBeta": 0.576,
+        "alpha": -87.7,
+        "rSquared": 0.052,
         "trackingErr": 18.85,
-        "infoRatio": -4.69
+        "infoRatio": -4.65
       }
     },
     {
@@ -1408,26 +1579,25 @@
       "name": "鹏华可转债债券A",
       "company": "鹏华基金",
       "manager": "王石千",
-      "nav": 1.5351,
-      "navDate": "2026-12-04",
+      "nav": 1.5161,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": -16.91,
-        "m1": -4.28,
-        "m3": -16.57,
-        "m6": -20.48,
-        "y1": -10.11,
-        "y2": 14.47,
-        "y3": 18.72
+        "ytd": -17.94,
+        "m1": -5.43,
+        "m3": -18.96,
+        "m6": -20.12,
+        "y1": -13.2,
+        "y2": 11.37,
+        "y3": 16.44
       },
       "risk": {
-        "annualVol": 23.82,
+        "annualVol": 23.84,
         "maxDrawdown": -30.24,
-        "sharpe": -0.67,
-        "calmar": -0.49,
-        "sortino": -0.7
+        "sharpe": -0.86,
+        "calmar": -0.64,
+        "sortino": -0.9
       },
       "history": [
-        1.8801,
         1.9138,
         1.8565,
         1.8699,
@@ -1516,9 +1686,67 @@
         1.5518,
         1.573,
         1.5772,
-        1.5351
+        1.5351,
+        1.5161
       ],
-      "quarterlyHistory": [],
+      "quarterlyHistory": [
+        {
+          "quarter": "24Q4",
+          "stock": "16.82",
+          "bond": "89.17",
+          "cash": "5.29",
+          "other": "-11.3"
+        },
+        {
+          "quarter": "25Q1",
+          "stock": "19.62",
+          "bond": "87.41",
+          "cash": "1.46",
+          "other": "-8.5"
+        },
+        {
+          "quarter": "25Q2",
+          "stock": "19.04",
+          "bond": "87.37",
+          "cash": "1.61",
+          "other": "-8.0"
+        },
+        {
+          "quarter": "25Q3",
+          "stock": "18.27",
+          "bond": "85.37",
+          "cash": "1.34",
+          "other": "-5.0"
+        },
+        {
+          "quarter": "25Q4",
+          "stock": "18.57",
+          "bond": "87.18",
+          "cash": "1.94",
+          "other": "-7.7"
+        },
+        {
+          "quarter": "26Q1",
+          "stock": "18.43",
+          "bond": "88.31",
+          "cash": "1.96",
+          "other": "-8.7"
+        },
+        {
+          "quarter": "26Q2",
+          "stock": "19.97",
+          "bond": "86.75",
+          "cash": "1.50",
+          "other": "-8.2"
+        },
+        {
+          "quarter": "26Q3",
+          "stock": "19.03",
+          "bond": "87.81",
+          "cash": "2.26",
+          "other": "-9.1"
+        }
+      ],
       "scenarioReturns": {
         "bondCrash2022": -2.8,
         "equityRally2023": 3.44,
@@ -1527,12 +1755,12 @@
         "rateCut2025": 10.35
       },
       "betaDecomp": {
-        "eqBeta": 0.731,
-        "bdBeta": 0.04,
-        "alpha": -138.63,
-        "rSquared": 0.1,
-        "trackingErr": 22.59,
-        "infoRatio": -6.14
+        "eqBeta": 0.734,
+        "bdBeta": 0.045,
+        "alpha": -140.53,
+        "rSquared": 0.101,
+        "trackingErr": 22.64,
+        "infoRatio": -6.21
       }
     },
     {
@@ -1540,26 +1768,25 @@
       "name": "安信民稳增长混合A",
       "company": "安信基金",
       "manager": "张翼飞",
-      "nav": 1.5643,
-      "navDate": "2026-12-04",
+      "nav": 1.5775,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 4.98,
-        "m1": 0.99,
-        "m3": -0.13,
-        "m6": -0.02,
-        "y1": 4.03,
-        "y2": 14.85,
-        "y3": 34.58
+        "ytd": 5.87,
+        "m1": 1.61,
+        "m3": 1.3,
+        "m6": 1.23,
+        "y1": 5.33,
+        "y2": 14.47,
+        "y3": 36.52
       },
       "risk": {
-        "annualVol": 8.03,
+        "annualVol": 8.06,
         "maxDrawdown": -6.68,
-        "sharpe": 0.63,
-        "calmar": 0.92,
-        "sortino": 0.73
+        "sharpe": 0.88,
+        "calmar": 1.23,
+        "sortino": 1.03
       },
       "history": [
-        1.5257,
         1.5389,
         1.5418,
         1.5542,
@@ -1648,7 +1875,8 @@
         1.5757,
         1.5712,
         1.5699,
-        1.5643
+        1.5643,
+        1.5775
       ],
       "quarterlyHistory": [
         {
@@ -1716,12 +1944,12 @@
         "rateCut2025": 2.28
       },
       "betaDecomp": {
-        "eqBeta": -0.009,
-        "bdBeta": -0.038,
-        "alpha": 6.43,
+        "eqBeta": -0.016,
+        "bdBeta": -0.05,
+        "alpha": 10.23,
         "rSquared": 0.0,
-        "trackingErr": 8.04,
-        "infoRatio": 0.8
+        "trackingErr": 8.03,
+        "infoRatio": 1.27
       }
     },
     {
@@ -1729,26 +1957,25 @@
       "name": "易方达增强回报债券A",
       "company": "易方达基金",
       "manager": "张清华",
-      "nav": 1.3987,
-      "navDate": "2026-12-04",
+      "nav": 1.4009,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 5.19,
-        "m1": -0.48,
-        "m3": 0.9,
-        "m6": 2.2,
-        "y1": 5.79,
-        "y2": 13.01,
-        "y3": 34.61
+        "ytd": 5.35,
+        "m1": -0.31,
+        "m3": 0.14,
+        "m6": 2.43,
+        "y1": 5.88,
+        "y2": 12.94,
+        "y3": 35.02
       },
       "risk": {
-        "annualVol": 2.68,
+        "annualVol": 2.69,
         "maxDrawdown": -1.28,
-        "sharpe": 2.89,
-        "calmar": 6.9,
-        "sortino": 3.38
+        "sharpe": 2.95,
+        "calmar": 7.04,
+        "sortino": 3.46
       },
       "history": [
-        1.3765,
         1.3755,
         1.3774,
         1.3784,
@@ -1837,7 +2064,8 @@
         1.3999,
         1.3992,
         1.4002,
-        1.3987
+        1.3987,
+        1.4009
       ],
       "quarterlyHistory": [
         {
@@ -1905,12 +2133,12 @@
         "rateCut2025": 4.09
       },
       "betaDecomp": {
-        "eqBeta": 0.003,
+        "eqBeta": 0.002,
         "bdBeta": 0.06,
-        "alpha": 4.3,
+        "alpha": 4.85,
         "rSquared": 0.001,
-        "trackingErr": 2.68,
-        "infoRatio": 1.6
+        "trackingErr": 2.69,
+        "infoRatio": 1.8
       }
     },
     {
@@ -1918,26 +2146,25 @@
       "name": "广发聚安混合A",
       "company": "广发基金",
       "manager": "任爽",
-      "nav": 1.489,
-      "navDate": "2026-12-04",
+      "nav": 1.488,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 1.99,
-        "m1": 0.27,
-        "m3": -0.2,
-        "m6": 0.47,
-        "y1": 2.76,
-        "y2": 6.36,
-        "y3": 14.27
+        "ytd": 1.92,
+        "m1": 0.2,
+        "m3": -0.27,
+        "m6": 0.61,
+        "y1": 2.34,
+        "y2": 6.13,
+        "y3": 14.2
       },
       "risk": {
-        "annualVol": 2.43,
+        "annualVol": 2.42,
         "maxDrawdown": -1.16,
-        "sharpe": 1.27,
-        "calmar": 3.62,
-        "sortino": 1.12
+        "sharpe": 1.02,
+        "calmar": 3.07,
+        "sortino": 0.9
       },
       "history": [
-        1.485,
         1.489,
         1.483,
         1.483,
@@ -2026,7 +2253,8 @@
         1.492,
         1.494,
         1.494,
-        1.489
+        1.489,
+        1.488
       ],
       "quarterlyHistory": [
         {
@@ -2095,11 +2323,11 @@
       },
       "betaDecomp": {
         "eqBeta": 0.05,
-        "bdBeta": 0.184,
-        "alpha": -9.12,
+        "bdBeta": 0.188,
+        "alpha": -9.39,
         "rSquared": 0.059,
-        "trackingErr": 2.36,
-        "infoRatio": -3.87
+        "trackingErr": 2.35,
+        "infoRatio": -3.99
       }
     },
     {
@@ -2107,26 +2335,25 @@
       "name": "博时裕腾纯债债券A",
       "company": "博时基金",
       "manager": "陈凯杨",
-      "nav": 1.0298,
-      "navDate": "2026-12-04",
+      "nav": 1.0322,
+      "navDate": "2026-12-07",
       "returns": {
-        "ytd": 5.06,
-        "m1": 0.52,
-        "m3": 1.5,
-        "m6": 2.11,
-        "y1": 5.43,
-        "y2": 11.69,
-        "y3": 26.75
+        "ytd": 5.31,
+        "m1": 0.65,
+        "m3": 1.71,
+        "m6": 2.4,
+        "y1": 5.57,
+        "y2": 11.77,
+        "y3": 26.97
       },
       "risk": {
-        "annualVol": 1.51,
+        "annualVol": 1.53,
         "maxDrawdown": -0.48,
-        "sharpe": 4.76,
-        "calmar": 17.45,
-        "sortino": 7.21
+        "sharpe": 4.88,
+        "calmar": 17.99,
+        "sortino": 7.46
       },
       "history": [
-        1.0111,
         1.0109,
         1.0108,
         1.0106,
@@ -2215,7 +2442,8 @@
         1.0296,
         1.0301,
         1.0298,
-        1.0298
+        1.0298,
+        1.0322
       ],
       "quarterlyHistory": [],
       "scenarioReturns": {
@@ -2226,12 +2454,12 @@
         "rateCut2025": 3.11
       },
       "betaDecomp": {
-        "eqBeta": -0.004,
-        "bdBeta": 0.073,
-        "alpha": 4.84,
-        "rSquared": 0.006,
-        "trackingErr": 1.51,
-        "infoRatio": 3.21
+        "eqBeta": -0.005,
+        "bdBeta": 0.078,
+        "alpha": 5.04,
+        "rSquared": 0.007,
+        "trackingErr": 1.52,
+        "infoRatio": 3.31
       }
     },
     {
